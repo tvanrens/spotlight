@@ -1,9 +1,9 @@
 # Four-year Warwick discovery report
 
-Generated: 2026-12-01 (publication cutoff 2022-12-01)
+Generated: 2027-01-01 (publication cutoff 2023-01-01)
 
-- Warwick candidate records: **31**
-- Proposed website stories (including existing): **28**
+- Warwick candidate records: **30**
+- Proposed website stories (including existing): **27**
 - Pending records requiring human review: **0**
 - Academic outputs skipped for insufficient source text: **1**
 - Automatically prepared academic stories: **0**
@@ -15,7 +15,7 @@ ALREADY ON SITE | Video: The SALIENT Sufra Food Bank Trial | 2026-11-03 | https:
 ALREADY ON SITE | Would you like a food parcel or supermarket gift card? Results from a trial testing what happens when you give people a choice of support in a food bank setting | 2026-11-03 | https://www.liverpool.ac.uk/population-health/about/public-health-policy-and-systems/salient-sufra/
 ALREADY ON SITE | A Systematic Review of Food Swap Interventions Used in Grocery Store Settings | 2026-10-27 | https://doi.org/10.1093/nutrit/nuag151
 ALREADY ON SITE | Response to the Dutch government consultation on the sugar tax (internetconsultatie suikerbelasting) | 2026-09-09 | https://www.internetconsultatie.nl/suikerbelasting/reactie/e2de901f-7fab-4360-b708-63c12b92e5cf
-ALREADY ON SITE | OP81 Evaluating the impact of community food shop membership on food insecurity and dietary quality: a natural experiment evaluation using quasi-random variation from a waitlist | 2026-09-01 | https://doi.org/10.1136/jech-2026-ssmabstracts.81
+ALREADY ON SITE | OP81 Evaluating the impact of community food shop membership on food insecurity and dietary quality: a natural experiment evaluation using quasi-random variation from a waitlist | 2026-09-01 | https://doi.org/10.1136/jech-2026-ssmabstracts.81
 ALREADY ON SITE | What if healthier, greener eating was cheaper and easier? The SALIENT food trials point the way | 2026-07-31 | https://www.ox.ac.uk/news/pulse/health-medicine-disease/salient
 ALREADY ON SITE | From plate to planet: Can we eat our way out of crisis? | 2026-06-05 | https://warwick.ac.uk/research/impact/plate-to-planet/
 ALREADY ON SITE | Effects of Eco-labels and Price Discounts on Promoting More Sustainable Grocery Purchases in an Online UK Supermarket: A Randomised Controlled Field Trial | 2026-05-07 | https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6724458
@@ -36,9 +36,8 @@ ALREADY ON SITE | Metabolic changes following intermittent fasting | 2024-02-01 
 ALREADY ON SITE | Evaluation of Interventions in Online Grocery Shopping for Sustainability and Health: An Adaptive Design Ra... | 2024-01-01 | https://doi.org/10.21203/rs.3.pex-2599/v2
 ALREADY ON SITE | Promoting sustainable food purchases in online grocery shopping: insights from a pilot randomised controlled field trial | 2024-01-01 | https://doi.org/10.21203/rs.3.rs-5262400/v1
 ALREADY ON SITE | News article: Healthy foods are often more expensive. Here’s why | 2023-12-27 | https://www.cnbc.com/2023/12/27/healthy-foods-are-often-more-expensive-heres-why.html
+ALREADY ON SITE | Rethinking the skills gap | 2023-11-01 | https://figshare.warwick.ac.uk/articles/journal_contribution/Rethinking_the_skills_gap/33751891
 ALREADY ON SITE | News article: Coventry professor says Rishi Sunak is treating us as 'fools' with his 'scandalous' net zero plans | 2023-09-22 | https://www.coventrytelegraph.net/news/coventry-news/coventry-professor-says-rishi-sunak-27760735
 SKIPPED: insufficient source text | Delayed adjustment and persistence in macroeconomic models | 2023-09-01 | https://figshare.warwick.ac.uk/articles/preprint/Delayed_adjustment_and_persistence_in_macroeconomic_models/33801745
-ALREADY ON SITE | Subsidise fruits and vegetables to encourage healthy and sustainable diets | 2023-05-26 | https://doi.org/10.25250/thescbr.brk710
+ALREADY ON SITE | Subsidise fruits and vegetables to encourage healthy and sustainable diets | 2023-05-26 | https://figshare.warwick.ac.uk/articles/journal_contribution/Subsidise_fruits_and_vegetables_to_encourage_healthy_and_sustainable_diets/34449873
 ALREADY ON SITE | Obesity stigma : causes, consequences, and potential solutions | 2023-03-01 | https://figshare.warwick.ac.uk/articles/journal_contribution/Obesity_stigma_causes_consequences_and_potential_solutions/33856762
-ALREADY ON SITE | Rethinking the skills gap | 2023-01-01 | https://figshare.warwick.ac.uk/articles/journal_contribution/Rethinking_the_skills_gap/33751891
-ALREADY ON SITE | Healthy diets, lifestyle changes and well-being during and after lockdown : longitudinal evidence from the West Midlands | 2022-12-30 | https://figshare.warwick.ac.uk/articles/journal_contribution/Healthy_diets_lifestyle_changes_and_well-being_during_and_after_lockdown_longitudinal_evidence_from_the_West_Midlands/33854290

@@ -581,28 +581,5 @@
       "labour market",
       "employment policy"
     ]
-  },
-  {
-    "id": "publication-c136ac91d492",
-    "title": "Healthy diets, lifestyle changes and well-being during and after lockdown : longitudinal evidence from the West Midlands",
-    "date": "2022-12-30",
-    "type": "Academic publication",
-    "source": "https://figshare.warwick.ac.uk/articles/journal_contribution/Healthy_diets_lifestyle_changes_and_well-being_during_and_after_lockdown_longitudinal_evidence_from_the_West_Midlands/33854290",
-    "doi": "10.1136/BMJNPH-2022-000562",
-    "abstract": "Background: 'Lockdowns' to control the spread of COVID-19 in the UK affected many aspects of life and may have adversely affected diets. We aimed to examine (1) the effect of lockdowns on fruit and vegetable consumption, as a proxy for healthy diets more generally, and on weight and well-being, (2) whether any subgroup was particularly affected and (3) the barriers and facilitators to a healthy diet in lockdown.\nMethods: We conducted a mixed-method longitudinal study, involving an online survey of 1003 adults in the West Midlands, UK, 494 of whom were surveyed at two different points in time. Our first time point was during stringent COVID-19 lockdown and the second during a period of more relaxed restrictions. We asked quantitative questions about fruit and vegetable consumption; physical activity, sociodemographic characteristics, body mass index and well-being and qualitative questions about the reasons behind reported changes.\nResults: We find no evidence for decreased fruit and vegetable consumption during lockdown compared with afterwards. If anything, consumption increased by half a portion daily among women, particularly among those who normally have a long commute. This finding, combined with a significant increase in physical activity, suggests that behaviours were healthier during lockdown, consistent with higher self-reported health. However, well-being deteriorated markedly, and participants reported being heavier during the lockdown as well. Our qualitative data suggest that an abundance of resources (more time) supported higher fruit and vegetable consumption during lockdown, despite increased access issues.\nConclusions: Our results may assuage concerns that lockdowns adversely affected diets. They may point to the impact of commuting on diet, particularly for women. We add longitudinal evidence to a growing body of literature on the adverse effect of lockdown on mental health.\n... \n8\nPDF",
-    "angle": "Lockdown boosted healthy eating but hit mental well-being",
-    "teaser": "A West Midlands study found that fruit and vegetable consumption rose during COVID-19 lockdown, especially among women with long commutes, alongside increased physical activity. Despite healthier lifestyle changes, participants reported poorer mental health and weight gain.",
-    "status": "ai-draft-needs-review",
-    "kind": "academic",
-    "local_image": "images/returning_to_city_life_together.png",
-    "image_alt": "Original colourful editorial illustration for Healthy diets, lifestyle changes and well-being during and after lockdown : longitudinal evidence from the West Midlands",
-    "authors": "Thijs van Rens, Petra Hanson, Oyinlola Oyebode, Lukasz Walasek, Thomas M Barber, Lena Al-Khudairy",
-    "venue": "BMJ Nutrition, Prevention &amp; Health",
-    "evidence_basis": "full-text candidate (https://figshare.warwick.ac.uk/articles/journal_contribution/Healthy_diets_lifestyle_changes_and_well-being_during_and_after_lockdown_longitudinal_evidence_from_the_West_Midlands/33854290)",
-    "tags": [
-      "nutrition",
-      "mentalhealth",
-      "lifestyle"
-    ]
   }
 ]
